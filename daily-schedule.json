@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "note": "Off Course daily schedule. Append only: never edit or remove an entry. A new entry starts at least 7 days after it is published.",
+  "entries": [
+    {
+      "from": "2026-12-16",
+      "courses": [
+        "course1",
+        "course2",
+        "course3",
+        "course4",
+        "course5",
+        "course6",
+        "course7",
+        "course8",
+        "course9",
+        "course10",
+        "course11",
+        "course12"
+      ]
+    }
+  ]
+}
